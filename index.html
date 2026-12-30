@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Attendance Management</h1>
+        <p>Manage student attendance easily</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Present</h3>
+                <p id="presentCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Absent</h3>
+                <p id="absentCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Not Marked</h3>
+                <p id="unmarkedCount">0</p>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName"
+                    placeholder="Enter student name" required>
+
+                <input type="text" id="rollNumber"
+                    placeholder="Enter roll number" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section class="attendance-section">
+            <h2>Mark Attendance</h2>
+
+            <label for="attendanceDate">Select Date:</label>
+            <input type="date" id="attendanceDate">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Attendance</th>
+                            <th>Percentage</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Attendance Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
